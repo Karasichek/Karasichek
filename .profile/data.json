@@ -1,5 +1,5 @@
 {
- "key": "95a4ef94",
+ "key": "74bde7aa",
  "stars": 3,
  "contributions": 50,
  "repos": 18,
@@ -120,7 +120,7 @@
   {
    "name": "cl0udly-mobile",
    "url": "https://github.com/Karasichek/cl0udly-mobile",
-   "text": "OpenCode on Android: a full OpenCode server running inside the phone. Skills, GitHub, phone tools. Unofficial client, beta.",
+   "text": "Your own AI assistant on your phone! By default use OpenCode, Gemini, Copilot and Pollinations free tier models. Support other providers by API",
    "fork": true,
    "stars": 1,
    "language": "Kotlin",
