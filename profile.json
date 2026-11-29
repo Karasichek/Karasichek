@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "login": "karasichek",
-  "seed": "#FD6B2A",
+  "login": "Karasichek",
+  "seed": "#FD6C2A",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -18,10 +18,10 @@
     "streak"
   ],
   "hidden": [
-    "about",
     "stats",
     "streak",
-    "buttons"
+    "buttons",
+    "about"
   ],
   "hero": {
     "greeting": "Hello! I'm",
@@ -67,16 +67,16 @@
             "label": "Kotlin"
           },
           {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
-          },
-          {
             "icon": "arrow_forward",
             "label": "Libraries"
           },
           {
             "icon": "brand:ktor",
             "label": "Ktor"
+          },
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "Compose"
           }
         ]
       },
@@ -123,10 +123,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "cromite",
-      "termux-nightly",
-      "tgxiki",
-      "struct"
+      "cl0udly-mobile",
+      "file-manager",
+      "rgm",
+      "termux-nightly"
     ],
     "overrides": {
       "Karasichek": {
@@ -137,11 +137,20 @@
         "icon": "brand:chromewebstore"
       },
       "termux-nightly": {
-        "text": "Termux fork with more styling and functionality",
+        "text": "Termux fork with more styling, functionality, and fun!",
         "icon": "terminal_2"
       },
       "tgxiki": {
         "text": "A telegram bot library on tgxiki.js"
+      },
+      "cl0udly-mobile": {
+        "icon": "brand:claudecode"
+      },
+      "file-manager": {
+        "icon": "brand:files"
+      },
+      "rgm": {
+        "text": "Run you gguf model with llama.cpp! Interactive CLI tool for chat, server routers, and benchmark response speed!"
       }
     },
     "empty": "No description yet :/",
