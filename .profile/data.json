@@ -1,7 +1,7 @@
 {
- "key": "d977dda4",
+ "key": "95a4ef94",
  "stars": 3,
- "contributions": 49,
+ "contributions": 50,
  "repos": 18,
  "followers": 0,
  "languages": [
@@ -99,7 +99,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 29,
     "today": true
    },
@@ -112,11 +112,20 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 2
  },
  "pins": [],
  "all": [
+  {
+   "name": "cl0udly-mobile",
+   "url": "https://github.com/Karasichek/cl0udly-mobile",
+   "text": "OpenCode on Android: a full OpenCode server running inside the phone. Skills, GitHub, phone tools. Unofficial client, beta.",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
   {
    "name": "cromite",
    "url": "https://github.com/Karasichek/cromite",
@@ -164,15 +173,6 @@
     "config",
     "github-config"
    ]
-  },
-  {
-   "name": "cl0udly-mobile",
-   "url": "https://github.com/Karasichek/cl0udly-mobile",
-   "text": "OpenCode on Android: a full OpenCode server running inside the phone. Skills, GitHub, phone tools. Unofficial client, beta.",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   },
   {
    "name": "file-manager",
