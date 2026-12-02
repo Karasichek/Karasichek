@@ -1,7 +1,7 @@
 {
- "key": "67a0bd70",
+ "key": "23d54e0",
  "stars": 3,
- "contributions": 50,
+ "contributions": 71,
  "repos": 18,
  "followers": 0,
  "languages": [
@@ -109,11 +109,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 22,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -128,7 +132,7 @@
   {
    "name": "cl0udly-mobile",
    "url": "https://github.com/Karasichek/cl0udly-mobile",
-   "text": "Your own AI assistant on your phone! By default use OpenCode, Gemini, Copilot and Pollinations free tier models. Support other providers by API",
+   "text": "Your own AI assistant on your phone!",
    "fork": true,
    "stars": 1,
    "language": "Kotlin",
