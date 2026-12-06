@@ -1,14 +1,10 @@
 {
- "key": "4c7bbebd",
+ "key": "260dd301",
  "stars": 3,
- "contributions": 71,
- "repos": 18,
+ "contributions": 64,
+ "repos": 17,
  "followers": 0,
  "languages": [
-  [
-   "Kotlin",
-   123533
-  ],
   [
    "Python",
    52870
@@ -55,7 +51,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 2,
     "day": 28,
     "today": false
    }
@@ -173,15 +169,6 @@
     "config",
     "github-config"
    ]
-  },
-  {
-   "name": "file-manager",
-   "url": "https://github.com/Karasichek/file-manager",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   },
   {
    "name": "termux-fastest-repo",
