@@ -1,5 +1,5 @@
 {
- "key": "aa639f9e",
+ "key": "944fdddd",
  "stars": 3,
  "contributions": 76,
  "repos": 19,
@@ -106,9 +106,13 @@
    {
     "c": 5,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -122,8 +126,8 @@
  "pins": [],
  "all": [
   {
-   "name": "cl0udly-mobile",
-   "url": "https://github.com/Karasichek/cl0udly-mobile",
+   "name": "cloudly",
+   "url": "https://github.com/Karasichek/cloudly",
    "text": "Your own AI assistant on your phone!",
    "fork": true,
    "stars": 1,
