@@ -1,7 +1,7 @@
 {
- "key": "862f56d7",
+ "key": "75febaf5",
  "stars": 3,
- "contributions": 86,
+ "contributions": 96,
  "repos": 19,
  "followers": 0,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "HTML",
-   1150
+   1122
   ]
  ],
  "days": [
@@ -119,7 +119,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 17,
     "today": true
    },
@@ -128,19 +128,30 @@
   ]
  ],
  "streak": {
-  "current": 3,
-  "longest": 3
+  "current": 4,
+  "longest": 4
  },
  "pins": [],
  "all": [
   {
    "name": "cloudly",
    "url": "https://github.com/Karasichek/cloudly",
-   "text": "Your own AI assistant on your phone!",
+   "text": "Unofficial OpenCode client & local host for Android — Ubuntu 24.04 in proot, no root. Agent chat, subagents, diff review from your phone.",
    "fork": true,
    "stars": 1,
    "language": "Kotlin",
-   "topics": []
+   "topics": [
+    "ai-agent",
+    "android",
+    "coding-agent",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "opencode",
+    "proot",
+    "termux",
+    "ubuntu"
+   ]
   },
   {
    "name": "cromite",
