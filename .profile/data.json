@@ -1,13 +1,21 @@
 {
- "key": "a1cb87d6",
- "stars": 3,
- "contributions": 108,
+ "key": "6c1aca96",
+ "stars": 4,
+ "contributions": 269,
  "repos": 19,
  "followers": 0,
  "languages": [
   [
+   "Kotlin",
+   2119747
+  ],
+  [
    "Python",
-   52870
+   136736
+  ],
+  [
+   "JavaScript",
+   10882
   ],
   [
    "Scheme",
@@ -25,7 +33,7 @@
  "days": [
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 6,
     "today": false
    },
@@ -35,12 +43,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 8,
     "today": false
    },
    {
-    "c": 6,
+    "c": 14,
     "day": 9,
     "today": false
    },
@@ -50,12 +58,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 11,
     "today": false
    },
    {
-    "c": 1,
+    "c": 21,
     "day": 12,
     "today": false
    }
@@ -67,39 +75,39 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 15,
     "day": 14,
     "today": false
    },
    {
-    "c": 2,
+    "c": 21,
     "day": 15,
     "today": false
    },
    {
-    "c": 8,
+    "c": 21,
     "day": 16,
     "today": false
    },
    {
-    "c": 10,
+    "c": 12,
     "day": 17,
     "today": false
    },
    {
-    "c": 0,
+    "c": 15,
     "day": 18,
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 19,
     "today": false
    }
   ],
   [
    {
-    "c": 12,
+    "c": 14,
     "day": 20,
     "today": false
    },
@@ -126,14 +134,18 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
   "current": 0,
-  "longest": 4
+  "longest": 7
  },
  "pins": [],
  "all": [
@@ -141,7 +153,7 @@
    "name": "cloudly",
    "url": "https://github.com/Karasichek/cloudly",
    "text": "Unofficial OpenCode client & local host for Android — Ubuntu 24.04 in proot, no root. Agent chat, subagents, diff review from your phone.",
-   "fork": true,
+   "fork": false,
    "stars": 1,
    "language": "Kotlin",
    "topics": [
