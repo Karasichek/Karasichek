@@ -1,21 +1,21 @@
 {
- "key": "d9eb8d06",
+ "key": "e36c9293",
  "stars": 17,
- "contributions": 469,
+ "contributions": 474,
  "repos": 19,
  "followers": 0,
  "languages": [
   [
    "Kotlin",
-   2150865
+   2163148
   ],
   [
    "Python",
-   136736
+   138930
   ],
   [
    "JavaScript",
-   10882
+   10875
   ],
   [
    "Scheme",
@@ -122,7 +122,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 30,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 7
  },
  "pins": [],
@@ -156,9 +156,9 @@
    "topics": []
   },
   {
-   "name": "cloudly",
-   "url": "https://github.com/Karasichek/cloudly",
-   "text": "Unofficial OpenCode client & local host for Android — Ubuntu 24.04 in proot, no root. Agent chat, subagents, diff review from your phone.",
+   "name": "sprout",
+   "url": "https://github.com/Karasichek/sprout",
+   "text": "A personal digital assistant on your phone, rich in functionality and smart features. All Batteries included!",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
