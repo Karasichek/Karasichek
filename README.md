@@ -13,3 +13,5 @@
 <a href="https://metawka.github.io/expressive-profile/?from=Karasichek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
+
+<p align="center"><a href="https://github.com/Karasichek/sprout"><strong>sprout</strong></a> — AI coding agent and OpenCode server on Android · <a href="https://karasichek.github.io/">karasichek.github.io</a> · <a href="https://github.com/Karasichek/sprout/releases">APK</a></p>
