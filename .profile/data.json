@@ -1,7 +1,7 @@
 {
- "key": "d76ed824",
+ "key": "1554bfd7",
  "stars": 17,
- "contributions": 475,
+ "contributions": 481,
  "repos": 19,
  "followers": 0,
  "languages": [
@@ -137,14 +137,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 2,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 7
  },
  "pins": [],
@@ -170,7 +170,7 @@
   {
    "name": "sprout",
    "url": "https://github.com/Karasichek/sprout",
-   "text": "A personal digital assistant on your phone, rich in functionality and smart features. All Batteries included!",
+   "text": "Sprout is an open-source Android app by Karasichek: an unofficial OpenCode client and local AI coding server on your phone (proot Ubuntu, no root). APK, source and docs on GitHub.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
