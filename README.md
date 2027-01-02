@@ -4,7 +4,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="20.345%" alt=""></picture><a href="https://t.me/KarasichekMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://discord.com/karasichekMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.552%" alt="discord"></picture></a><a href="https://x.com/KarasichekMC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="10.814%" alt="x"></picture></a><a href="https://ko-fi.com/karasichek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="13.820%" alt="kofi"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="20.345%" alt=""></picture>
 
-<a href="https://github.com/Karasichek/rgm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rgm-dark.svg"><img src="assets/project-rgm-light.svg" width="49%" alt="rgm"></picture></a>&nbsp;<a href="https://github.com/Karasichek/termux-nightly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-termux-nightly-dark.svg"><img src="assets/project-termux-nightly-light.svg" width="49%" alt="termux-nightly"></picture></a>
+<a href="https://github.com/Karasichek/sprout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sprout-dark.svg"><img src="assets/project-sprout-light.svg" width="49%" alt="sprout"></picture></a>&nbsp;<a href="https://github.com/Karasichek/termux-nightly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-termux-nightly-dark.svg"><img src="assets/project-termux-nightly-light.svg" width="49%" alt="termux-nightly"></picture></a>
+
+<a href="https://github.com/Karasichek/cromite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cromite-dark.svg"><img src="assets/project-cromite-light.svg" width="49%" alt="cromite"></picture></a>&nbsp;<a href="https://github.com/Karasichek/rgm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rgm-dark.svg"><img src="assets/project-rgm-light.svg" width="49%" alt="rgm"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
@@ -13,5 +15,3 @@
 <a href="https://metawka.github.io/expressive-profile/?from=Karasichek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
-
-<p align="center"><a href="https://github.com/Karasichek/sprout"><strong>sprout</strong></a> — AI coding agent and OpenCode server on Android · <a href="https://karasichek.github.io/">karasichek.github.io</a> · <a href="https://github.com/Karasichek/sprout/releases">APK</a></p>

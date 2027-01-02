@@ -123,10 +123,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "cl0udly-mobile",
-      "file-manager",
-      "rgm",
-      "termux-nightly"
+      "sprout",
+      "termux-nightly",
+      "cromite",
+      "rgm"
     ],
     "overrides": {
       "Karasichek": {
@@ -134,7 +134,7 @@
       },
       "cromite": {
         "text": "Cromite enhanced, with better UI and UX",
-        "icon": "brand:chromewebstore"
+        "icon": "brand:googlechrome"
       },
       "termux-nightly": {
         "text": "Termux fork with more styling, functionality, and fun!",
@@ -151,6 +151,10 @@
       },
       "rgm": {
         "text": "Run you gguf model with llama.cpp! Interactive CLI tool for chat, server routers, and benchmark response speed!"
+      },
+      "sprout": {
+        "text": "An open-source AI assistant on your phone that can interact with your phone, write code, make apps, and much more.",
+        "icon": "brand:opencode"
       }
     },
     "empty": "No description yet :/",
